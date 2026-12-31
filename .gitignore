@@ -47,3 +47,10 @@ venv/
 
 # Environment
 .env
+
+# Processed datasets and metadata
+attention/attention_v2_clean.csv
+attention/attention_v3_clean.csv
+daisee/frames_labeled.csv
+mrl_eyes/mrl_clean.csv
+rldd/rldd_frames.csv
